@@ -1,0 +1,17 @@
+/* The footer every page shares (the home page has the same rules inline). Colours come from each page's
+   --text, --text-muted and --accent variables. */
+.footer-links { font-size: 0.8rem; color: var(--text-muted); }
+.footer-copy { margin-bottom: .35rem; }
+.copy-glyph { vertical-align: -1px; }
+.powered { display: flex; align-items: center; justify-content: center; gap: .6rem; flex-wrap: wrap; margin-top: 1.25rem; font-size: 0.8rem; }
+.powered-item, .powered-item:visited { display: inline-flex; align-items: center; color: var(--text-muted); transition: color .2s; }
+.powered-item:hover, .powered-item:focus-visible { color: var(--text); opacity: 1; }
+.powered-logo { height: 28px; width: auto; display: block;
+            filter: grayscale(1) brightness(1); opacity: .7; transition: filter .2s ease, opacity .2s ease; }
+.powered-item:hover .powered-logo, .powered-item:focus-visible .powered-logo { filter: grayscale(0) brightness(1); opacity: 1; }
+.made { margin-top: .75rem; font-size: 0.8rem; color: var(--text-muted); }
+.made a, .made a:visited { color: var(--text-muted); transition: color .2s; }
+.made a:hover, .made a:focus-visible { color: var(--text); opacity: 1; }
+.made-icon { display: inline-block; width: 1em; height: 1em; vertical-align: -0.125em; }
+.made-love { font-size: 0.85em; color: #e5484d; } .made-code { font-size: 1em; color: #30a46c; } .made-coffee { font-size: 0.95em; color: #a0703f; }
+footer .footer-links a, footer .footer-links a:visited { color: var(--accent); }
