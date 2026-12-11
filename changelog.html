@@ -83,6 +83,7 @@
         .site-banners { --banner-page-bg: var(--bg); --banner-text: var(--text); --banner-site: #FFBA1A; --banner-site-light: #855D00; }
     </style>
     <link rel="stylesheet" href="/assets/site-banner.css">
+    <link rel="stylesheet" href="/assets/footer.css">
     <script id="discord:component-embed" type="application/json">{"component":{"type":17,"accent_color":16759322,"components":[{"type":9,"components":[{"type":10,"content":"-# [Stux.Games](https://stux.games)\n## [Changelog](https://gamepage.stux.games/changelog)\nEverything that's changed on this Stux.Games placeholder page, release by release."}],"accessory":{"type":11,"media":{"url":"https://global.media.stux.games/icon-light.png"}}},{"type":1,"components":[{"type":2,"style":5,"label":"Open page","url":"https://gamepage.stux.games/changelog"},{"type":2,"style":5,"label":"Stux.Games","url":"https://stux.games"}]}]}}</script>
 </head>
 <body>
@@ -103,7 +104,22 @@
 </main>
 
 <footer>
-    <p><svg class="copy-glyph" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false"><title>Copyright</title><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.2 6.3A2.6 2.6 0 1 0 10.2 9.7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span class="sr-only">Copyright</span> <span data-copyright-years data-start="2026">2026</span> Stux.Games. All rights reserved.</p>
+        <p class="footer-links footer-copy"><svg class="copy-glyph" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false"><title>Copyright</title><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.2 6.3A2.6 2.6 0 1 0 10.2 9.7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span class="sr-only">Copyright</span> <span data-copyright-years data-start="2026">2026</span> Stux.Games. All rights reserved.</p>
+        <p class="footer-links">
+            <a href="/changelog" data-version-link>Changelog</a>
+            &middot;
+            <a href="/legal">Boring Legal Stuff</a>
+            &middot;
+            <a href="/sitemap/">Sitemap</a>
+        </p>
+        <div class="powered">
+            <a href="https://stux.games" class="powered-item" target="_blank" rel="noopener">
+                <img class="powered-logo for-light" src="https://global.media.stux.games/logo.png" alt="Stux.Games" title="Stux.Games" height="28">
+                <img class="powered-logo for-dark" src="https://global.media.stux.games/logo-light.png" alt="Stux.Games" title="Stux.Games" height="28">
+            </a>
+        </div>
+        <p class="made">Created with <svg class="made-icon made-love" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><title>Love</title><path fill="currentColor" d="M12 21.2 10.6 20C5.4 15.3 2 12.2 2 8.4 2 5.3 4.4 3 7.4 3c1.7 0 3.4.8 4.6 2.1C13.2 3.8 14.9 3 16.6 3 19.6 3 22 5.3 22 8.4c0 3.8-3.4 6.9-8.6 11.6z"/></svg> / <svg class="made-icon made-code" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><title>Code</title><path fill="currentColor" d="M8.3 6.3 9.7 7.7 5.4 12l4.3 4.3-1.4 1.4L2.6 12zm7.4 0L21.4 12l-5.7 5.7-1.4-1.4 4.3-4.3-4.3-4.3zM13.6 3.7l1.9.6-5 16-1.9-.6z"/></svg> / <svg class="made-icon made-coffee" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><title>Coffee</title><path fill="currentColor" d="M3 8h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zm14 1.5h1.5a2.5 2.5 0 0 1 0 5H17v-2h1.5a.5.5 0 0 0 0-1H17zM6 2h2v4H6zm4 0h2v4h-2zM2 20h16v2H2z"/></svg><span class="sr-only"> love, code and coffee</span>
+            by <a href="https://stux.games" target="_blank" rel="noopener">Stux.Games</a></p>
 </footer>
 
 <script>
@@ -239,6 +255,7 @@
     })();
 </script>
 <script>(function(){var y=new Date().getFullYear();document.querySelectorAll('[data-copyright-years]').forEach(function(e){var s=parseInt(e.getAttribute('data-start'),10);e.textContent=s>=y?String(y):s+'–'+y;});})();</script>
+    <script src="/assets/footer.js"></script>
     <script src="/assets/dev-mode.js"></script>
     <script src="/assets/site-banners.js"></script>
     <script src="/assets/site-banner.js"></script>
