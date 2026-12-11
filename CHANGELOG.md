@@ -5,6 +5,23 @@ All notable changes to Stux.Games Gamepage are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Date Versioning](https://datevers.ing) since v26.10.23 (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/).
 
+## v26.12.11
+
+### Added
+
+- `assets/footer.css` and `assets/footer.js`: the footer's styles and its version link, shared by every page
+
+### Changed
+
+- **One footer on every page.** The Changelog, Sitemap, Boring Legal Stuff and legal pages now have the same footer
+  as the home page: the copyright, the version (linking to the changelog) · Boring Legal Stuff · Sitemap, the
+  Stux.Games logo and "Created with". Before, they only had the copyright line
+
+### Removed
+
+- The "Every Stux.Games Game" link next to the footer logo, and the "Every game" button in the home page's Discord
+  embed: games.stux.games is moving into stux.games
+
 ## v26.11.15-1
 
 ### Changed

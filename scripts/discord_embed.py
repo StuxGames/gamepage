@@ -24,7 +24,7 @@ HOME = {
     "title": "Game page not set up yet",
     "desc": "The game is on our list, but its page hasn't been built. Check back soon, or ask Stux.Games about it.",
     "note": "Stux.Games placeholder page",
-    "buttons": {"Visit Stux.Games": SITE_URL, "Every game": "https://games.stux.games"},
+    "buttons": {"Visit Stux.Games": SITE_URL},
 }
 
 TAG_RE = re.compile(r'[ \t]*<script id="discord:component-embed"[^>]*>.*?</script>\n?|'
